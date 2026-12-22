@@ -69,5 +69,6 @@
     "directory": "",
     "branch": "main",
     "browseUrl": "https://github.com/OstroCowork/javascript-agent"
-  }
+  },
+  "agentType": "developer"
 }
